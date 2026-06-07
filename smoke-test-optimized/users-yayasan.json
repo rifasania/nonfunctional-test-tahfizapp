@@ -1,0 +1,42 @@
+[
+  {
+    "email": "yayasan1@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan2@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan3@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan4@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan5@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan6@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan7@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan8@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan9@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "yayasan10@load.test",
+    "password": "password123"
+  }
+]

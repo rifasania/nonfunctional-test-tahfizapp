@@ -1,0 +1,22 @@
+[
+  {
+    "email": "siswa01@dummy.test",
+    "password": "password123"
+  },
+  {
+    "email": "siswa02@dummy.test",
+    "password": "password123"
+  },
+  {
+    "email": "siswa03@dummy.test",
+    "password": "password123"
+  },
+  {
+    "email": "siswa04@dummy.test",
+    "password": "password123"
+  },
+  {
+    "email": "siswa05@dummy.test",
+    "password": "password123"
+  }
+]

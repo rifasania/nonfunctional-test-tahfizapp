@@ -1,0 +1,42 @@
+[
+  {
+    "email": "admin1@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin2@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin3@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin4@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin5@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin6@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin7@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin8@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin9@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "admin10@load.test",
+    "password": "password123"
+  }
+]
