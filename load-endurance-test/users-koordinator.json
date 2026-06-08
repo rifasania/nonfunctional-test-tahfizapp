@@ -1,0 +1,42 @@
+[
+  {
+    "email": "koord1@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord2@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord3@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord4@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord5@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord6@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord7@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord8@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord9@load.test",
+    "password": "password123"
+  },
+  {
+    "email": "koord10@load.test",
+    "password": "password123"
+  }
+]
